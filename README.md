@@ -1,5 +1,11 @@
 # 5hon.com
 
+> **2026年12月3日：5honはよろずコムへ移転しました。**
+>
+> 縦書きEPUBの生成は、[新しい5hon（4roz.com/5hon/）](https://4roz.com/5hon/)で引き続き無料・登録不要でご利用いただけます。旧サイト（5hon.com）は2026年12月末に閉鎖予定です。
+>
+> このリポジトリは、旧版のソースコードを [MITライセンス](./LICENSE) で引き続き公開します。生成フォームを含む[移転前のソース一式](https://github.com/yo4e/5hon-com/tree/b344ee088fbfbcc97c200a1856f07c8e67fce44d)も参照できます。
+
 **Googleドキュメントから、iPhone/iPad「ブック（Apple Books）」で心地よく読める縦書きEPUBを生成する無料Webツール。**
 
 > Generate vertical-writing EPUB3 optimized for Apple Books from Google Docs.
